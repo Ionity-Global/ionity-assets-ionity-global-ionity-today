@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="IONITY SPLITZ 1-9 Cycle Icon">
+  <defs><linearGradient id="pLine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00E0FF"/><stop offset="1" stop-color="#00F0B5"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="#04070D"/>
+  <circle cx="256" cy="256" r="150" fill="none" stroke="url(#pLine)" stroke-width="24" stroke-dasharray="1 0"/>
+  <path d="M256 106 A150 150 0 0 1 406 256" fill="none" stroke="#FF9500" stroke-width="24" stroke-linecap="round"/>
+  <text x="256" y="288" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="130" font-weight="800" fill="url(#pLine)">9</text>
+  <text x="256" y="420" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="30" font-weight="700" letter-spacing="8" fill="#9FE7FF">1→9→1</text>
+</svg>
