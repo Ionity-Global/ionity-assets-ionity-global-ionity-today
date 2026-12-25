@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="IONITY SPLITZ Unified Icon">
+  <defs>
+    <linearGradient id="szBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#04070D"/>
+    </linearGradient>
+    <linearGradient id="szLine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00E0FF"/>
+      <stop offset="1" stop-color="#00F0B5"/>
+    </linearGradient>
+    <radialGradient id="szGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#00F0B5" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#00F0B5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#szBg)"/>
+  <circle cx="256" cy="256" r="200" fill="url(#szGlow)"/>
+  <g stroke="url(#szLine)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- break-based SPLITZ mark: | / \ | = W/|/\| half and 8's X + bars -->
+    <path d="M118 150 V362"/>
+    <path d="M394 150 V362"/>
+    <path d="M168 150 L256 262 L344 150"/>
+    <path d="M168 362 L256 250 L344 362" stroke-dasharray="58 22"/>
+  </g>
+  <circle cx="256" cy="256" r="14" fill="#FF9500"/>
+  <text x="256" y="462" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="34" font-weight="700" letter-spacing="10" fill="#9FE7FF">SPLITZ</text>
+</svg>
