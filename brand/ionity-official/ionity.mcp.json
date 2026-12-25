@@ -1,0 +1,408 @@
+{
+  "schema_version": "2025-06-18",
+  "name": "ionity-splitz-text",
+  "title": "Ionity Global - SPLITZ Unified Stencil & 5-Set Segment Protocol",
+  "brand": "Ionity Global",
+  "policy_id": "986aed",
+  "version": "0.5",
+  "description": "Ionity Global SPLITZ unified 1-9 alphanumeric contact-point stencil codec, POLICY-986aed 5-set (5-5-5-5-6) segment coordinates, stroke weights, Text-Stencil ANSI dialect and PUA encoding.",
+  "homepage": "https://text.ionity.co.za/",
+  "spec_url": "https://text.ionity.co.za/ionity.schema.json",
+  "font_url": "https://text.ionity.co.za/assets/fonts/SPLITZ-v0.5.ttf",
+  "server": {
+    "transport": "streamable-http",
+    "endpoint": "https://text.ionity.co.za/api/mcp",
+    "method": "POST",
+    "content_type": "application/json",
+    "stateless": true
+  },
+  "text_stencil": {
+    "A": "/-\\",
+    "B": "|3",
+    "C": "C",
+    "D": "|)",
+    "E": "|=",
+    "F": "|~",
+    "G": "C¬",
+    "H": "|-|",
+    "I": "'|'",
+    "J": "._|",
+    "K": "|<",
+    "L": "|_",
+    "M": "|\\/|",
+    "N": "|\\|",
+    "O": "()",
+    "P": "|°",
+    "Q": "(),",
+    "R": "|>,",
+    "S": "Cɔ",
+    "T": "-|-",
+    "U": "|_|",
+    "V": "\\/",
+    "W": "|/\\|",
+    "X": ",\\'",
+    "Y": "V|",
+    "Z": "-/-",
+    "0": "()",
+    "1": "'|",
+    "2": "~_",
+    "3": "=|",
+    "4": "|+|",
+    "5": "5",
+    "6": "/ɔ",
+    "7": "-/",
+    "8": "-X_",
+    "9": "c/",
+    "!": "'!",
+    "?": "^?",
+    ".": "·",
+    ",": ",",
+    ":": ":",
+    ";": ";",
+    "-": "-",
+    "+": "+",
+    "=": "=",
+    "*": "*",
+    "/": "/",
+    "\\": "\\",
+    "^": "^",
+    "<": "<",
+    ">": ">",
+    "(": "(",
+    ")": ")",
+    "[": "[",
+    "]": "]",
+    "{": "{",
+    "}": "}",
+    "|": "|",
+    "_": "_",
+    "~": "~",
+    "@": "@",
+    "#": "#",
+    "$": "$",
+    "%": "%",
+    "&": "&",
+    " ": "   "
+  },
+  "set_partition": [
+    "ABCDE",
+    "FGHIJ",
+    "KLMNO",
+    "PQRST",
+    "UVWXYZ"
+  ],
+  "stroke_weights": {
+    "A": 3,
+    "B": 2,
+    "C": 2,
+    "D": 2,
+    "E": 4,
+    "F": 3,
+    "G": 2,
+    "H": 3,
+    "I": 3,
+    "J": 3,
+    "K": 3,
+    "L": 2,
+    "M": 4,
+    "N": 3,
+    "O": 2,
+    "P": 3,
+    "Q": 3,
+    "R": 3,
+    "S": 2,
+    "T": 2,
+    "U": 3,
+    "V": 2,
+    "W": 4,
+    "X": 4,
+    "Y": 3,
+    "Z": 3
+  },
+  "segment_coords": {
+    "A": {
+      "pos": 1,
+      "set": 1,
+      "code": "1,1",
+      "weight": 3
+    },
+    "B": {
+      "pos": 2,
+      "set": 1,
+      "code": "2,1",
+      "weight": 2
+    },
+    "C": {
+      "pos": 3,
+      "set": 1,
+      "code": "3,1",
+      "weight": 2
+    },
+    "D": {
+      "pos": 4,
+      "set": 1,
+      "code": "4,1",
+      "weight": 2
+    },
+    "E": {
+      "pos": 5,
+      "set": 1,
+      "code": "5,1",
+      "weight": 4
+    },
+    "F": {
+      "pos": 1,
+      "set": 2,
+      "code": "1,2",
+      "weight": 3
+    },
+    "G": {
+      "pos": 2,
+      "set": 2,
+      "code": "2,2",
+      "weight": 2
+    },
+    "H": {
+      "pos": 3,
+      "set": 2,
+      "code": "3,2",
+      "weight": 3
+    },
+    "I": {
+      "pos": 4,
+      "set": 2,
+      "code": "4,2",
+      "weight": 3
+    },
+    "J": {
+      "pos": 5,
+      "set": 2,
+      "code": "5,2",
+      "weight": 3
+    },
+    "K": {
+      "pos": 1,
+      "set": 3,
+      "code": "1,3",
+      "weight": 3
+    },
+    "L": {
+      "pos": 2,
+      "set": 3,
+      "code": "2,3",
+      "weight": 2
+    },
+    "M": {
+      "pos": 3,
+      "set": 3,
+      "code": "3,3",
+      "weight": 4
+    },
+    "N": {
+      "pos": 4,
+      "set": 3,
+      "code": "4,3",
+      "weight": 3
+    },
+    "O": {
+      "pos": 5,
+      "set": 3,
+      "code": "5,3",
+      "weight": 2
+    },
+    "P": {
+      "pos": 1,
+      "set": 4,
+      "code": "1,4",
+      "weight": 3
+    },
+    "Q": {
+      "pos": 2,
+      "set": 4,
+      "code": "2,4",
+      "weight": 3
+    },
+    "R": {
+      "pos": 3,
+      "set": 4,
+      "code": "3,4",
+      "weight": 3
+    },
+    "S": {
+      "pos": 4,
+      "set": 4,
+      "code": "4,4",
+      "weight": 2
+    },
+    "T": {
+      "pos": 5,
+      "set": 4,
+      "code": "5,4",
+      "weight": 2
+    },
+    "U": {
+      "pos": 1,
+      "set": 5,
+      "code": "1,5",
+      "weight": 3
+    },
+    "V": {
+      "pos": 2,
+      "set": 5,
+      "code": "2,5",
+      "weight": 2
+    },
+    "W": {
+      "pos": 3,
+      "set": 5,
+      "code": "3,5",
+      "weight": 4
+    },
+    "X": {
+      "pos": 4,
+      "set": 5,
+      "code": "4,5",
+      "weight": 4
+    },
+    "Y": {
+      "pos": 5,
+      "set": 5,
+      "code": "5,5",
+      "weight": 3
+    },
+    "Z": {
+      "pos": 6,
+      "set": 5,
+      "code": "6,5",
+      "weight": 3
+    }
+  },
+  "unified_cycle": {
+    "A": 1,
+    "B": 2,
+    "C": 3,
+    "D": 4,
+    "E": 5,
+    "F": 6,
+    "G": 7,
+    "H": 8,
+    "I": 9,
+    "J": 1,
+    "K": 2,
+    "L": 3,
+    "M": 4,
+    "N": 5,
+    "O": 6,
+    "P": 7,
+    "Q": 8,
+    "R": 9,
+    "S": 1,
+    "T": 2,
+    "U": 3,
+    "V": 4,
+    "W": 5,
+    "X": 6,
+    "Y": 7,
+    "Z": 8,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 8,
+    "9": 9,
+    "0": 0
+  },
+  "tools": [
+    {
+      "name": "ionity_segments",
+      "description": "Encode or decode POLICY-986aed 5-set segment coordinates (pos,set. tokens, e.g. DI <-> 4,1.4,2., ALPHA <-> 1,1.2,3.1,4.3,2.1,1.) with stroke-weight sum and 1-9 cycle.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "type": "string",
+            "enum": [
+              "encode",
+              "decode"
+            ],
+            "default": "encode"
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "text"
+        ]
+      },
+      "endpoint": "https://text.ionity.co.za/api/segments"
+    },
+    {
+      "name": "ionity_encode",
+      "description": "Encode plain text to Ionity SPLITZ Text-Stencil ANSI dialect, PUA U+E000+, unified 1-9 cycle and policy 986aed segments.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "text"
+        ]
+      },
+      "endpoint": "https://text.ionity.co.za/api/encode"
+    },
+    {
+      "name": "ionity_decode",
+      "description": "Decode Ionity SPLITZ Text-Stencil ANSI dialect, PUA Unicode or segment coordinates back to plain text.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "text"
+        ]
+      },
+      "endpoint": "https://text.ionity.co.za/api/decode"
+    },
+    {
+      "name": "ionity_cycle",
+      "description": "Compute unified 1-9 cyclic segment (10 completes back to 1, 0=() floor, no negatives) with per-character breakdown.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "text"
+        ]
+      },
+      "endpoint": "https://text.ionity.co.za/api/cycle"
+    },
+    {
+      "name": "ionity_spec",
+      "description": "Fetch the Ionity Global SPLITZ specification, set partition, stroke weights, glyph tokens and font URL.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      },
+      "endpoint": "https://text.ionity.co.za/ionity.schema.json"
+    }
+  ],
+  "resources": {
+    "spec": "https://text.ionity.co.za/ionity.schema.json",
+    "policy_poc": "https://text.ionity.co.za/IONITY-POLICY-986aed-POC.md",
+    "well_known_mcp": "https://text.ionity.co.za/.well-known/mcp.json",
+    "font": "https://text.ionity.co.za/assets/fonts/SPLITZ-v0.5.ttf",
+    "css": "https://text.ionity.co.za/assets/splitz.css"
+  }
+}
