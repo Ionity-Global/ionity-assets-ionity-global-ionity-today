@@ -1,0 +1,101 @@
+{
+  "name": "IONITY OFFICIAL \u2014 Unified Icon Pack",
+  "brand": "IONITY OFFICIAL",
+  "owner": "Ionity Global (Pty) Ltd",
+  "policy_id": "986aed",
+  "version": "1.0.0",
+  "source_of_truth": "https://index.ionity.co.za/assets/official/",
+  "mirrors": {
+    "text_portal": "https://text.ionity.co.za/assets/",
+    "github_assets": "https://github.com/Ionity-Global/ionity-assets-ionity-global-ionity-today/tree/main/unified-icon-pack"
+  },
+  "icons": [
+    {
+      "file": "ionity-splitz-icon.svg",
+      "type": "svg",
+      "role": "SPLITZ unified primary icon"
+    },
+    {
+      "file": "ionity-splitz-icon-dark.svg",
+      "type": "svg",
+      "role": "SPLITZ dark variant"
+    },
+    {
+      "file": "ionity-splitz-icon-512.png",
+      "type": "png",
+      "size": 512,
+      "role": "app icon"
+    },
+    {
+      "file": "ionity-splitz-icon-192.png",
+      "type": "png",
+      "size": 192,
+      "role": "android/chrome icon"
+    },
+    {
+      "file": "ionity-splitz-icon-128.png",
+      "type": "png",
+      "size": 128,
+      "role": "small icon"
+    },
+    {
+      "file": "ionity-splitz-maskable-512.png",
+      "type": "png",
+      "size": 512,
+      "role": "maskable icon"
+    },
+    {
+      "file": "ionity-splitz-code.svg",
+      "type": "svg",
+      "role": "5-set coordinate badge"
+    },
+    {
+      "file": "ionity-splitz-phase.svg",
+      "type": "svg",
+      "role": "1-9 cycle emblem"
+    },
+    {
+      "file": "ionity-node-mark-transparent.svg",
+      "type": "svg",
+      "role": "official orbital node mark (from index.ionity.co.za)"
+    },
+    {
+      "file": "ionity-favicon.svg",
+      "type": "svg",
+      "role": "official favicon"
+    },
+    {
+      "file": "ionity-orbit-logo.svg",
+      "type": "svg",
+      "role": "official orbit logo"
+    },
+    {
+      "file": "ionity-wordmark-transparent-dark.svg",
+      "type": "svg",
+      "role": "official wordmark (dark)"
+    },
+    {
+      "file": "ionity-wordmark-transparent-light.svg",
+      "type": "svg",
+      "role": "official wordmark (light)"
+    },
+    {
+      "file": "ionity-logo-primary-clean.svg",
+      "type": "svg",
+      "role": "official primary logo"
+    }
+  ],
+  "branding": [
+    "branding/ionity-official-lockup-dark.svg",
+    "branding/ionity-official-lockup-light.svg",
+    "branding/ionity-official-banner.svg"
+  ],
+  "colors": {
+    "official_blue": "#0079E3",
+    "official_cyan": "#00D2FF",
+    "official_amber": "#FF9500",
+    "splitz_mint": "#00F0B5",
+    "splitz_sky": "#38BDF8",
+    "bg_deep": "#04070D"
+  }
+}
